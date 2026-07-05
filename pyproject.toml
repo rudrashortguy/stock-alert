@@ -1,0 +1,11 @@
+[project]
+name = "stock-alert"
+version = "1.0.0"
+description = "Stock price alert webhook"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = false

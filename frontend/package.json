@@ -1,0 +1,23 @@
+{
+  "name": "stock-alert",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "axios": "latest",
+    "a": "latest",
+    "x": "latest",
+    "i": "latest",
+    "o": "latest",
+    "s": "latest"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions"
+  ]
+}
